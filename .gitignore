@@ -1,0 +1,28 @@
+# Simulation temporary and massive output files (LTspice / SPICE)
+*.raw
+*.log
+*.fft
+*.op.raw
+*.net
+
+# KiCad backups and lock files
+*-backups/
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+
+# Altium / Eagle / Proteus temporary files
+History/
+__Previews/
+*.PrjPcbStructure
+*.s#*
+*.b#*
+*.pdsbak
+
+# OS and Office temporary files
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx
