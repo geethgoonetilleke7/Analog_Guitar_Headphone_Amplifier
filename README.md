@@ -16,7 +16,9 @@ A compact analog amplifier designed to drive headphones directly from a passive 
 
 ## Circuit & Schematic
 
-[Write 2–3 sentences explaining the signal chain: input buffering, tone/gain control, and headphone driver stage.]
+
+
+![Circuit Design](images/multisim_circuit.jpeg)
 
 ![Circuit Schematic](images/pcb_schematic.jpg)
 
@@ -25,9 +27,10 @@ A compact analog amplifier designed to drive headphones directly from a passive 
 
 ## Bill of Materials
 
-See the full component list in [bom/bom.xlsx](bom/Bill of Materials-guitar_amp_26.09.2026.xlsx).
+See the full component list in [bom/Bill of Materials-guitar_amp_26.09.2026.xlsx
+](bom/Bill of Materials-guitar_amp_26.09.2026.xlsx).
 
 ## Documentation
 
-* [Final Project Report (PDF)](docs/Headphone_Guitar_Amplifier_Report_v3 (1).pdf)
-* [Project Presentation (PDF)](docs/Presentation2_updated.pdf)
+* [Final Project Report (PDF)](project documents/Headphone_Guitar_Amplifier_Report_v3 (1).pdf)
+* [Project Presentation (PDF)](project documents/Presentation2_updated.pdf)
