@@ -25,7 +25,7 @@ A compact analog amplifier designed to drive headphones directly from a passive 
 
 ## PCB Design
 
-![PCB 3D View](images/pcb-3d-view.png)
+![PCB 3D View](images/3dpcb.jpeg)
 
 * [PCB Layout (PDF)](hardware/exports/pcb-layout.pdf)
 * [Manufacturing Gerbers](hardware/gerbers/)
